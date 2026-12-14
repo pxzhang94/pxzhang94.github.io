@@ -1,3 +1,6 @@
+### 2027
+Ong Chong Yong, Alson Sim Wei Jie, **\*Peixin Zhang**, Jun Sun, "Forecasting Side Effects of Activation Steering", AAAI 2027.
+
 ### 2026
 Xiangxiang Chen, **\*Peixin Zhang**, Jun Sun, Wenhai Wang, Jingyi Wang, "Rounding-Guided Backdoor Injection in Deep Learning Model Quantization", NDSS 2026. \[[PDF](http://pxzhang94.github.io/paper/ai_analysis/qura.pdf), [Bibtex](http://pxzhang94.github.io/bibtex/ndss2026.html)\]
 
