@@ -96,9 +96,9 @@ Others: Securities qualification of the Securities Association of China
 
 ### Services
 
-- Organizing Committee: [Large Model Safety Workshop (Singapore) 2025](https://lmxsafety.com/2025/)(Local Co-Chairs), [Large Model Safety Workshop (Singapore) 2024](https://lmxsafety.com/2024/)(Local Co-Chairs), [SETTA 2026](https://www.setta2026.sg)(Local Co-Chairs), [ICFEM 2025](https://icfem2025.github.io)(Local Co-Chairs)
+- Organizing Committee: [ISSTA 2027](https://conf.researchr.org/home/issta-2027)(Local Chair \& Web Chair), [Large Model Safety Workshop (Singapore) 2025](https://lmxsafety.com/2025/)(Local Co-Chairs), [Large Model Safety Workshop (Singapore) 2024](https://lmxsafety.com/2024/)(Local Co-Chairs), [SETTA 2026](https://www.setta2026.sg)(Local Co-Chairs), [ICFEM 2025](https://icfem2025.github.io)(Local Co-Chairs)
 - Speaker: ICRA 2024, The 4th China Symposium on Metamorphic Testing Technology, ChinaSoft 2020, ICSE 2020
-- Program Committee/Reviewer: TIFS, TOSEM, TSE, WWW 2027, ICLR 2027, AAAI 2027, NeurIPS 2026, ICLR 2026, ICLR 2025, SCIS, JKSUCIS, RA-L, TOPS, IST, TKDD, TNNLS, JSEP, JCST, IJCAI 2025, ECAI 2025, SETTA 2026，ICFEM 2026, ICFEM 2025, ICECCS 2025, IROS 2024
+- Program Committee/Reviewer: TIFS, TOSEM, TSE, ISSTA 2027, ICML 2027, WWW 2027, ICLR 2027, AAAI 2027, NeurIPS 2026, ICLR 2026, ICLR 2025, SCIS, JKSUCIS, RA-L, TOPS, IST, TKDD, TNNLS, JSEP, JCST, IJCAI 2025, ECAI 2025, SETTA 2026，ICFEM 2026, ICFEM 2025, ICECCS 2025, IROS 2024
 - Volunteer: ATVA 2023, PRDC 2023, SANER 2019, NASAC 2019
 
 ### Activities

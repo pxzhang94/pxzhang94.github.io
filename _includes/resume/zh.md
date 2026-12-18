@@ -94,10 +94,10 @@
 
 ### 科研服务
 
-- Organizing Committee: [Large Model Safety Workshop (Singapore) 2025](https://lmxsafety.com/2025/)(Local Co-Chairs), [Large Model Safety Workshop (Singapore) 2024](https://lmxsafety.com/2024/)(Local Co-Chairs), [SETTA 2026](https://www.setta2026.sg)(Local Co-Chairs), [ICFEM 2025](https://icfem2025.github.io)(Local Co-Chairs)
-- Speaker: ICRA 2024, The 4th China Symposium on Metamorphic Testing Technology, ChinaSoft 2020, ICSE 2020
-- Program Committee/Reviewer: TIFS, TOSEM, TSE, WWW 2027, ICLR 2027, AAAI 2027, NeurIPS 2026, ICLR 2026, ICLR 2025, SCIS, JKSUCIS, RA-L, TOPS, IST, TKDD, TNNLS, JSEP, JCST, IJCAI 2025, ECAI 2025, SETTA 2026，ICFEM 2026, ICFEM 2025, ICECCS 2025, IROS 2024
-- Volunteer: ATVA 2023, PRDC 2023, SANER 2019, NASAC 2019
+- 组织委员会: [ISSTA 2027](https://conf.researchr.org/home/issta-2027)(Local Chair \& Web Chair), [Large Model Safety Workshop (Singapore) 2025](https://lmxsafety.com/2025/)(Local Co-Chairs), [Large Model Safety Workshop (Singapore) 2024](https://lmxsafety.com/2024/)(Local Co-Chairs), [SETTA 2026](https://www.setta2026.sg)(Local Co-Chairs), [ICFEM 2025](https://icfem2025.github.io)(Local Co-Chairs)
+- 演讲: ICRA 2024, The 4th China Symposium on Metamorphic Testing Technology, ChinaSoft 2020, ICSE 2020
+- 程序委员会/审稿: TIFS, TOSEM, TSE, ISSTA 2027, ICML 2027, WWW 2027, ICLR 2027, AAAI 2027, NeurIPS 2026, ICLR 2026, ICLR 2025, SCIS, JKSUCIS, RA-L, TOPS, IST, TKDD, TNNLS, JSEP, JCST, IJCAI 2025, ECAI 2025, SETTA 2026，ICFEM 2026, ICFEM 2025, ICECCS 2025, IROS 2024
+- 志愿者: ATVA 2023, PRDC 2023, SANER 2019, NASAC 2019
 
 <!-- - 组织委员会：[大模型安全研讨会（新加坡）2025](https://lmxsafety.com/2025/)(组织联合主席), [大模型安全研讨会（新加坡）2024](https://lmxsafety.com/2024/)(组织联合主席), [可靠软件工程研讨会2026(SETTA 2026)](https://www.setta2026.sg)(组织联合主席), [第26届形式化工程方法国际会议(ICFEM 2025)](https://icfem2025.github.io)(组织联合主席)
 - 报告：[IEEE机器人与自动化国际会议2024（ICRA 2024）](https://2024.ieee-icra.org), 第四届中国蜕变测试技术研讨会, [CCF中国软件大会2020（ChinaSoft 2020）](https://chinasoft2020.cqu.edu.cn/), [第42届国际软件工程会议（ICSE 2020）](https://conf.researchr.org/home/icse-2020)
