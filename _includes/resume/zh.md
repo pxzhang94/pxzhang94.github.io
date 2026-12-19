@@ -11,7 +11,8 @@
 ### 科研经历
 
 > [新加坡管理大学系统分析与验证小组](https://sav-smu.github.io)，2022.09-，人工智能测试与验证方向
->> 论文发表："Which Influence Are We Estimating? The Role of Counterfactual Specifications in Data Attribution", Zhe Li, Wei Zhao, **\*Peixin Zhang**, Jun Sun, International Conference on Learning Representations (ICLR), 2027<br/><br/>
+>> 论文发表："ClawGuard: A Runtime Enforcement Framework for Tool-Augmented LLM Agents Against Indirect Prompt Injection", Wei Zhao, Zhe Li, **\*Peixin Zhang**, Jun Sun, International Conference on Software Engineering (ICSE), 2027<br/><br/>
+"Which Influence Are We Estimating? The Role of Counterfactual Specifications in Data Attribution", Zhe Li, Wei Zhao, **\*Peixin Zhang**, Jun Sun, International Conference on Learning Representations (ICLR), 2027<br/><br/>
 "Forecasting Side Effects of Activation Steering", Ong Chong Yong, Alson Sim Wei Jie, **\*Peixin Zhang**, Jun Sun, AAAI Conference on Artificial Intelligence (AAAI), 2027<br/><br/>
 ["Rounding-Guided Backdoor Injection in Deep Learning Model Quantization"](http://pxzhang94.github.io/paper/ai_analysis/qura.pdf), Xiangxiang Chen, **\*Peixin Zhang**, Jun Sun, Wenhai Wang, Jingyi Wang, Network and Distributed System Security Symposium (NDSS), 2026<br/><br/>
 ["DDOR: Delta Debugging for Explainable Overrefusal Testing and Repair"](http://pxzhang94.github.io/paper/ai_analysis/ddor.pdf), Qinyan Zhou, **\*Peixin Zhang**, Jun Sun, Haonan Zhang, Dongxia Wang, International Symposium on Software Testing and Analysis (ISSTA), 2026<br/><br/>

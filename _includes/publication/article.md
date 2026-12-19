@@ -1,4 +1,6 @@
 ### 2027
+Wei Zhao, Zhe Li, **\*Peixin Zhang**, Jun Sun, "ClawGuard: A Runtime Enforcement Framework for Tool-Augmented LLM Agents Against Indirect Prompt Injection", ICSE 2027.
+
 Zhe Li, Wei Zhao, **\*Peixin Zhang**, Jun Sun, "Which Influence Are We Estimating? The Role of Counterfactual Specifications in Data Attribution", ICLR 2027.
 
 Ong Chong Yong, Alson Sim Wei Jie, **\*Peixin Zhang**, Jun Sun, "Forecasting Side Effects of Activation Steering", AAAI 2027.
